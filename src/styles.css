@@ -1,0 +1,163 @@
+/* Reset & Base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body, html {
+  height: 100%;
+}
+
+body {
+  transition: background 0.3s ease, color 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* App Wrapper */
+.app {
+  width: 100%;
+  max-width: 600px;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Light Theme */
+.app.light {
+  background: #ffffff;
+  color: #222;
+}
+
+/* Dark Theme */
+.app.dark {
+  background: #1f1f1f;
+  color: #f0f0f0;
+}
+
+/* Layout */
+.layout-mobile,
+.layout-desktop {
+  width: 100%;
+}
+
+/* Header */
+h1 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+/* Preferences Panel */
+.preferences {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.preferences label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: inherit;
+}
+
+select {
+  margin-top: 0.5rem;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  font-size: 1rem;
+}
+
+.app.dark select {
+  background-color: #2a2a2a;
+  color: #fff;
+  border: 1px solid #555;
+}
+
+/* Workout Logger Card */
+.logger {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  transition: background 0.3s ease;
+}
+
+.app.dark .logger {
+  background: rgba(40, 40, 40, 0.95);
+  box-shadow: 0 2px 12px rgba(255, 255, 255, 0.05);
+}
+
+.logger h2 {
+  font-size: 1.4rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* Input Styling */
+input[type="number"],
+textarea {
+  width: 100%;
+  padding: 10px 14px;
+  margin: 10px 0;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: #fafafa;
+}
+
+.app.dark input,
+.app.dark textarea {
+  background-color: #2a2a2a;
+  color: #fff;
+  border: 1px solid #444;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #2e8bff;
+}
+
+/* Optional: Button */
+button {
+  padding: 10px 16px;
+  margin-top: 1rem;
+  width: 100%;
+  background-color: #2e8bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #1a6fe0;
+}
+
+/* Responsive Layout */
+@media (max-width: 600px) {
+  .preferences {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: stretch;
+  }
+
+  .app {
+    padding: 1.5rem;
+    margin: 1rem;
+  }
+}
